@@ -1,0 +1,8 @@
+{
+  "name": "compactdiff",
+  "description": "compactdiff, shows what Claude Code forgot when it compacted a session.",
+  "owner": { "name": "rnOverflow" },
+  "plugins": [
+    { "name": "compactdiff", "source": "./", "description": "Compare a session before and after each compaction." }
+  ]
+}

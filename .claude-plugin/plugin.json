@@ -1,0 +1,10 @@
+{
+  "name": "compactdiff",
+  "description": "See what Claude Code's compaction dropped from a session: files, your instructions and failed attempts the summary does not mention.",
+  "version": "1.0.0",
+  "author": { "name": "rnOverflow" },
+  "homepage": "https://github.com/rnOverflow/compactdiff",
+  "repository": "https://github.com/rnOverflow/compactdiff",
+  "license": "MIT",
+  "keywords": ["compaction", "context", "sessions", "memory"]
+}
